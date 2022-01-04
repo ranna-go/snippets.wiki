@@ -1,4 +1,4 @@
-# REST API
+snippets is accessed via a HTTP REST API.
 
 ## Models
 
